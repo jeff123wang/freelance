@@ -16,9 +16,9 @@ disableKinds = ["taxonomy", "term"]
   description = "Calm, plain-English technology help for older adults — phone, email, photos, and more. Remote or in-person."
   phone = "+1-614-619-1336"
   phoneDisplay = "(614) 619-1336"
-  email = "help@jwautomation.com"
+  email = "help@vivianwu.me"
   location = "Temple City, CA"
-  formAction = "https://formspree.io/f/placeholder"
+  formAction = "https://formspree.io/f/mzdqkbek"
 
 [markup]
   [markup.goldmark]
