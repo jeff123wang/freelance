@@ -1,0 +1,26 @@
+baseURL = "https://freelance.pages.dev/"
+defaultContentLanguage = "en"
+title = "GGO Tech Help"
+
+[languages.en]
+  locale = "en-us"
+  languageName = "English"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[build]
+  writeStats = false
+
+[params]
+  tagline = "Patient tech help for seniors"
+  description = "Calm, plain-English technology help for older adults — phone, email, photos, and more. Remote or in-person."
+  phone = "+1-555-123-4567"
+  phoneDisplay = "(555) 123-4567"
+  email = "help@ggotechhelp.com"
+  location = "Your City, Your State"
+  formAction = "https://formspree.io/f/placeholder"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

@@ -1,0 +1,24 @@
+- name: Quick help call
+  duration: 15–20 minutes
+  price: "$30"
+  note: "One small question — email link, setting, or quick fix."
+
+- name: Standard session
+  duration: 60 minutes
+  price: "$75"
+  note: "Default booking — we'll go at your pace and write down the steps."
+
+- name: In-home visit
+  duration: 90 minutes
+  price: "$110"
+  note: "At your home or a coffee shop. Travel fee may apply outside local area."
+
+- name: New device setup
+  duration: ~2 hours
+  price: "$135"
+  note: "iPhone, iPad, or Android out of the box — contacts, Wi-Fi, and basics."
+
+- name: 3-session package
+  duration: 3 × 60 minutes
+  price: "$200"
+  note: "Save about 15%. Good for learning several skills over a few weeks."
