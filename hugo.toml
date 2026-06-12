@@ -1,6 +1,6 @@
 baseURL = "https://freelance.pages.dev/"
 defaultContentLanguage = "en"
-title = "GGO Tech Help"
+title = "JW Automation"
 
 [languages.en]
   locale = "en-us"
@@ -14,10 +14,10 @@ disableKinds = ["taxonomy", "term"]
 [params]
   tagline = "Patient tech help for seniors"
   description = "Calm, plain-English technology help for older adults — phone, email, photos, and more. Remote or in-person."
-  phone = "+1-555-123-4567"
-  phoneDisplay = "(555) 123-4567"
-  email = "help@ggotechhelp.com"
-  location = "Your City, Your State"
+  phone = "+1-614-619-1336"
+  phoneDisplay = "(614) 619-1336"
+  email = "help@jwautomation.com"
+  location = "Temple City, CA"
   formAction = "https://formspree.io/f/placeholder"
 
 [markup]

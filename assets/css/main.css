@@ -88,8 +88,17 @@ a:hover {
 }
 
 .logo {
-  height: 56px;
+  display: block;
+  height: 72px;
   width: auto;
+  border-radius: 8px;
+}
+
+.brand-tagline {
+  font-size: 0.95rem;
+  color: var(--color-muted);
+  max-width: 14rem;
+  line-height: 1.35;
 }
 
 .site-title {

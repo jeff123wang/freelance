@@ -4,7 +4,7 @@ Copy this into email, a printed form, or a Google Form for each new client.
 
 ---
 
-**GGO Tech Help — New client intake**
+**JW Automation — New client intake**
 
 Date: _______________
 

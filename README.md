@@ -1,4 +1,4 @@
-# GGO Tech Help
+# JW Automation
 
 Patient technology help for seniors — Hugo site for [Cloudflare Pages](https://pages.cloudflare.com/).
 
@@ -33,4 +33,4 @@ hugo server -D
 
 ## Brand
 
-**GGO Tech Help** — uses logo from `static/images/logo.svg` (GGO palette: teal `#3497B5`, green `#78A957`).
+**JW Automation** — logo at `static/images/logo.png`.
