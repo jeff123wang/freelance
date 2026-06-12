@@ -19,6 +19,8 @@ disableKinds = ["taxonomy", "term"]
   email = "help@vivianwu.me"
   location = "Temple City, CA"
   formAction = "https://formspree.io/f/mzdqkbek"
+  formSuccessMessage = "Thank you! A technician will contact you within 24 hours."
+  formErrorMessage = "Something went wrong. Please call us instead."
 
 [markup]
   [markup.goldmark]

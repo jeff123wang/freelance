@@ -123,21 +123,40 @@
           <li><strong>Email:</strong> <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></li>
         </ul>
       </div>
-      <form class="contact-form" action="{{ .Site.Params.formAction }}" method="POST">
-        <label>
-          Your name
-          <input type="text" name="name" required autocomplete="name">
-        </label>
-        <label>
-          Phone or email
-          <input type="text" name="contact" required>
-        </label>
-        <label>
-          What do you need help with?
-          <textarea name="message" rows="4" required></textarea>
-        </label>
-        <button type="submit" class="btn btn-primary">Send message</button>
-      </form>
+      <div class="contact-form-wrap">
+        <form
+          id="contact-form"
+          class="contact-form"
+          action="{{ .Site.Params.formAction }}"
+          method="POST"
+          data-success-message="{{ .Site.Params.formSuccessMessage }}"
+          data-error-message="{{ .Site.Params.formErrorMessage }}"
+        >
+          <label>
+            Your name
+            <input type="text" name="name" required autocomplete="name">
+          </label>
+          <label>
+            Phone or email
+            <input type="text" name="contact" required>
+          </label>
+          <label>
+            What do you need help with?
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary" id="contact-submit">Send message</button>
+        </form>
+        <div id="form-success" class="form-feedback form-success" hidden>
+          <p class="form-feedback-title">Message received</p>
+          <p id="form-success-text">{{ .Site.Params.formSuccessMessage }}</p>
+          <p class="form-feedback-note">Or call <a href="tel:{{ .Site.Params.phone }}">{{ .Site.Params.phoneDisplay }}</a> if you need help sooner.</p>
+        </div>
+        <div id="form-error" class="form-feedback form-error" hidden>
+          <p class="form-feedback-title">Could not send</p>
+          <p id="form-error-text">{{ .Site.Params.formErrorMessage }}</p>
+          <p class="form-feedback-note">Call <a href="tel:{{ .Site.Params.phone }}">{{ .Site.Params.phoneDisplay }}</a> or email <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a>.</p>
+        </div>
+      </div>
     </div>
   </section>
 </main>
@@ -147,4 +166,6 @@
     <p>&copy; {{ now.Year }} {{ .Site.Title }}. Patient tech help for seniors.</p>
   </div>
 </footer>
+{{ $js := resources.Get "js/contact-form.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" defer></script>
 {{ end }}
